@@ -23,3 +23,14 @@
 #     i +=1
 # print(sum)
 
+# n=int(input("enter a number: "))                         #ques5
+# for i in range (1, n+1):
+#     print(" " * (n - i), end="" )
+#     print("*" * (2 *i-1), end="" )
+#     print("")
+
+# n=int(input("enter the number:"))                  #ques6
+# product=1
+# for i in range(1,n+1):
+#     product=product*i
+# print(f"the factorial of {n} is {product}")
