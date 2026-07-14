@@ -39,3 +39,37 @@
 # for i in range(1,n+1):
 #   print(" " * (n-i), end="")
 #   print("*" * (2*i-1))
+
+
+# snake, water, gun
+
+import random 
+computer= random.choice([-1,0,1])
+youstr= input("enter your choice: ")
+youdict= {
+    "s":1,
+    "w":-1,
+    "g":0
+    }
+reversedict={
+    1:"snake",
+    0:"gun",
+    -1: "water"
+    }
+you= youdict[youstr]
+print(f"You chose {reversedict[you]} and computer chose {reversedict[computer]}")
+if(computer==you):
+    print("draw")
+else:
+    if(computer==-1 and you==1):
+        print("YOu lose")
+    elif(computer==-1 and you==0):
+        print("YOu lose")
+    elif(computer==1 and you==-1):
+        print("YOu won")
+    elif(computer==1 and you==0):
+        print("YOu won")
+    elif(computer==0 and you==1):
+        print("YOu lose")
+    elif(computer==0 and you==-1):
+        print("YOu won")
