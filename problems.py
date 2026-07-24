@@ -56,7 +56,7 @@ reversedict={
     0:"gun",
     -1: "water"
     }
-you= youdict[youstr]
+you = youdict[youstr]
 print(f"You chose {reversedict[you]} and computer chose {reversedict[computer]}")
 if(computer==you):
     print("draw")
