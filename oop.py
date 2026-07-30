@@ -10,16 +10,18 @@
 # print(c.cube())
 
 
-class student:
-    def __init__(self, name, marks):
-        self.name=name
-        self.marks=marks
-    def study(self):
-        if self.marks>=90:
-            print(f"{self.name} got excelllent marks")
-        else:
-            print("bhaad me ja")
-s=student("surabhi", 100)
-print(s.name, s.marks)
-s.study()
+# class student:
+#     def __init__(self, name, marks):
+#         self.name=name
+#         self.marks=marks
+#     def study(self):
+#         if self.marks>=90:
+#             print(f"{self.name} got excelllent marks")
+#         else:
+#             print("bhaad me ja")
+# s=student("surabhi", 100)
+# print(s.name, s.marks)
+# s.study()
+
+
 
