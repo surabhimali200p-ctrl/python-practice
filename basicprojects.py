@@ -49,3 +49,22 @@
 
 # print("Quiz completed!!")
 # print(f"Your score is {score}/5)
+
+amount=0
+l=["1.Money spent"
+   ,"2.Money earnt"
+   ,"3.View balance"
+   ,"4. exit"]
+print(l)
+while True:
+    c=int(input("WHAT DO YOU WANNA VIEW: "))
+    if c==1:
+        e=int(input("enter the amount you spent: "))
+        amount= amount- e
+    elif c==2:
+        e=int(input("enter the amount you earnt: "))
+        amount= amount+ e
+    elif c==3:
+        print(amount)
+    else:
+        break
